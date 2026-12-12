@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kangrea: nguồn khách ngoài quảng cáo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#241a1e;--mute:#6d5f64;--line:#e4d9db;--wine:#6a1c38;--blush:#f7ebe9;--rose:#f3b7a8;--grey:#d5cccd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+.in{max-width:1120px;margin:auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(40px,6vw,76px)}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.14;margin:0 0 20px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 14px;max-width:68ch}
+.sub{color:var(--mute);margin-bottom:28px}
+.note{color:var(--mute);font-size:14px;margin-top:18px}
+a{color:var(--wine)}
+.hero{background:var(--wine);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,84px);align-items:center}
+.hero p{font-size:18px;color:#f6e3e4}
+.hero .by{font-size:14px;margin:26px 0 0}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,.8vw,9px)}
+.dots i{aspect-ratio:1;border-radius:50%;background:#fff}
+.dots i.ad{background:var(--rose)}
+.key{display:flex;justify-content:space-between;gap:16px;margin-top:18px;font-size:15px;line-height:1.4}
+.key b{display:block;font-size:30px;line-height:1.1}
+.key div:first-child b{color:var(--rose)}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+nav .in{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:13px 0;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{color:var(--wine);text-decoration:underline;text-underline-offset:5px}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.asks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:30px 0 0;padding:0;list-style:none}
+.asks li{border-top:3px solid var(--wine);padding-top:14px}
+.asks b{display:block;margin-bottom:6px;font-size:17px;line-height:1.35}
+.tint{background:var(--blush)}
+.why{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end}
+.cols{display:flex;gap:clamp(6px,1.6vw,18px);align-items:flex-end;height:300px}
+.col{flex:1;text-align:center;font-size:14px;color:var(--mute)}
+.bar{background:var(--grey);border-radius:4px 4px 0 0;display:flex;align-items:flex-end;margin:4px 0 8px}
+.bar span{background:var(--wine);color:#fff;width:100%;font-weight:600;display:grid;place-items:center;border-top:2px solid var(--blush)}
+.leg{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;margin-bottom:14px}
+.leg i{display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:2px}
+.facts{margin:0;padding:0;list-style:none}
+.facts li{padding:16px 0;border-top:1px solid #dfcccb}
+.facts b{display:block;font-size:25px;line-height:1.25;color:var(--wine)}
+.gantt{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,9.5em);column-gap:20px;align-items:center}
+.gantt>*{padding-block:13px;border-top:1px solid var(--line);align-self:stretch;display:flex;align-items:center}
+.gantt .h{border:0;font-size:14px;color:var(--mute);padding-block:4px 8px}
+.gantt .ax{justify-content:space-between}
+.gantt a{font-weight:600;text-decoration:none}
+.gantt a:hover{text-decoration:underline}
+.tr i{flex:none;height:26px;border-radius:4px;background:var(--wine);color:#fff;font:600 13px/26px inherit;font-style:normal;font-size:13px;line-height:26px;padding-left:8px;white-space:nowrap}.tr i:empty{padding:0}.tr span{margin-left:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.gantt .who{font-size:14px;color:var(--mute);line-height:1.4}
+.m{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:12px clamp(24px,5vw,64px);padding-block:34px;border-top:1px solid var(--line)}
+.m ul{margin:0;padding-left:1.15em}.m li{margin-bottom:9px;max-width:68ch}.m li::marker{color:var(--wine)}
+.m .g{color:var(--mute);font-size:15px;margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}thead th{border-bottom:2px solid var(--ink)}
+.tint td,.tint th{border-color:#dfcccb}.tint thead th{border-color:var(--ink)}
+.num{font-variant-numeric:tabular-nums;font-weight:600}
+.gift{margin:4px 0 20px}
+.cmp{margin:18px 0 0;font-size:15px}
+.cmp div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:8px}
+.cmp span{display:block;background:var(--wine);color:#fff;padding:5px 10px;border-radius:0 4px 4px 0;white-space:nowrap;font-weight:600}
+.cmp span.o{background:var(--grey);color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,64px)}
+.gate{margin:0}.gate dt{font-weight:700;color:var(--wine);font-size:19px}.gate dd{margin:2px 0 20px;max-width:60ch}
+.end{background:var(--wine);color:#fff}.end p{color:#f6e3e4}.end h2{max-width:24ch}
+footer{font-size:14px;color:var(--mute);padding-block:26px}
+footer p{margin-bottom:6px;max-width:none}
+@media(max-width:820px){.hero .in,.why,.m,.two{grid-template-columns:minmax(0,1fr)}.asks{grid-template-columns:repeat(2,minmax(0,1fr))}.dots{max-width:380px}.key{max-width:380px}.why{align-items:start}}
+@media(max-width:600px){
+.asks{grid-template-columns:minmax(0,1fr);gap:20px}
+.gantt{grid-template-columns:minmax(0,1fr)}.gantt>*{border:0;padding-block:3px}.gantt .nm{border-top:1px solid var(--line);padding-top:13px}.gantt .who{padding-bottom:13px}.gantt .h:not(.ax){display:none}
+.cols{height:240px}.col{font-size:13px}
+.stack thead{display:none}.stack tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td:first-child{font-weight:600;font-size:16px}.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--mute)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{display:none}.hero,.end,.tint,.bar,.bar span,.tr i,.dots i,.cmp span{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{padding-block:24px}.m,tr,.asks li{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="hero"><section class="in">
+<div>
+<h1>Xây 7 nguồn khách ngoài quảng cáo cho Kangrea</h1>
+<p>Cứ 100 đồng doanh thu thì 57 đồng trả cho quảng cáo. Đề xuất chạy thử 90 ngày để có 60 khách mới mỗi tháng không đến từ quảng cáo.</p>
+<p class="by">Đề xuất trình ban lãnh đạo, 12/12/2026. Người đề xuất: Khiêm, Marketing.</p>
+</div>
+<div>
+<div class="dots" id="dots" role="img" aria-label="100 chấm là 100 đồng doanh thu, 57 chấm là tiền quảng cáo"></div>
+<div class="key"><div><b>57đ</b>trả cho quảng cáo</div><div><b>43đ</b>cho mọi chi phí còn lại và lợi nhuận</div></div>
+</div>
+</section></header>
+
+<nav aria-label="Mục lục"><div class="in"><a href="#duyet">Cần duyệt</a><a href="#vi-sao">Vì sao</a><a href="#phuong-an">7 phương án</a><a href="#cach-lam">Cách làm</a><a href="#lo-trinh">Lộ trình</a><a href="#cach-do">Cách đo</a><a href="#phap-ly">Pháp lý</a></div></nav>
+
+<main>
+<section class="in" id="duyet">
+<h2>Bốn việc cần ban lãnh đạo duyệt</h2>
+<p>Thời gian thử từ 15/12/2026 đến 15/3/2027. Quảng cáo vẫn chạy như cũ trong thời gian này.</p>
+<ol class="asks">
+<li><b>Chương trình khách giới thiệu khách</b>Mở đầu tháng 1 để kịp mùa làm đẹp trước Tết (mùng 1 là 6/2/2027).</li>
+<li><b>Khoảng 30 triệu đồng mỗi tháng</b>Bằng 5% tiền quảng cáo tháng 11, chưa gồm giá vốn quà tặng.</li>
+<li><b>Ghi nguồn của mọi khách mới</b>Lễ tân hỏi "biết Kangrea từ đâu". Thiếu bước này thì không biết phương án nào hiệu quả.</li>
+<li><b>Mỗi phòng ban một người phụ trách</b>Theo bảng phân công ở phần lộ trình.</li>
+</ol>
+</section>
+
+<div class="tint"><section class="in" id="vi-sao">
+<h2>Từ tháng 8, quảng cáo lấy đi 46-56% doanh thu mỗi tháng</h2>
+<p class="sub">Từ tháng 5 đến tháng 11/2026, Kangrea chi 3,95 tỷ đồng quảng cáo để có 6,89 tỷ doanh thu.</p>
+<div class="why">
+<div>
+<div class="leg"><span><i style="background:var(--wine)"></i>Chi quảng cáo, % trên doanh thu</span><span><i style="background:var(--grey)"></i>Doanh thu, triệu đồng</span></div>
+<div class="cols" id="cols"></div>
+</div>
+<ul class="facts">
+<li><b>Chi thêm 10%, doanh thu chỉ tăng 6%</b>Tháng 11 so với tháng 8.</li>
+<li><b>1.020.000đ mỗi lượt mua</b>Chi phí quảng cáo tháng 11 trên 599 lượt mua. Riêng trẻ hóa là 1.060.000đ.</li>
+<li><b>Rủi ro dồn vào một chỗ</b>Tài khoản bị khóa hoặc giá thầu tăng thì lượng khách mới giảm ngay.</li>
+</ul>
+</div>
+<p class="note">Nguồn: Google Sheet Kangrea, chi phí trước thuế. Doanh thu theo số cơ sở và sale báo, chưa đối soát. Chưa có dữ liệu về khách tự tìm đến, khách cũ quay lại và khách được giới thiệu.</p>
+</section></div>
+
+<section class="in" id="phuong-an">
+<h2>Ba phương án đầu dùng tệp khách đang có nên ra khách sớm nhất</h2>
+<p class="sub">Bốn phương án sau chậm hơn nhưng tạo tài sản lâu dài cho thương hiệu. Thanh màu là khoảng thời gian dự kiến bắt đầu có khách.</p>
+<div class="gantt" id="gantt"><div class="h">Phương án</div><div class="h ax"><span>Bắt đầu</span><span>2 tháng</span><span>4 tháng</span><span>6 tháng</span></div><div class="h">Phụ trách</div></div>
+<p class="note">Thời gian là ước tính để lập kế hoạch, sẽ chỉnh lại sau 30 ngày đo thật.</p>
+</section>
+
+<section class="in" id="cach-lam" style="padding-top:0">
+<h2 style="margin-bottom:26px">Cách làm từng phương án</h2>
+
+<article class="m" id="p1"><div><h3>1. Khách giới thiệu khách</h3><p class="g">Khách đến với niềm tin sẵn. Chỉ trả quà khi có khách thật.</p></div>
+<div>
+<table class="stack gift"><thead><tr><th>Số khách giới thiệu</th><th>Người giới thiệu nhận</th></tr></thead><tbody>
+<tr><td>1 khách</td><td>1 buổi chăm sóc da</td></tr>
+<tr><td>3 khách</td><td>Thêm 1 buổi trẻ hóa</td></tr>
+<tr><td>5 khách</td><td>Thêm 1 liệu trình chăm sóc da</td></tr>
+<tr><td>10 khách</td><td>Thẻ khách thân thiết: ưu đãi cố định và ưu tiên đặt lịch trong 1 năm</td></tr></tbody></table>
+<ul>
+<li><b>Khách mới nhận:</b> ưu đãi lần đầu hoặc 1 buổi chăm sóc da.</li>
+<li><b>Điều kiện:</b> tặng sau khi khách mới đã làm và thanh toán xong. Khách mới phải chưa có trong dữ liệu Kangrea.</li>
+<li><b>Ghi nhận:</b> dùng số điện thoại người giới thiệu làm mã. Quà có hạn 90 ngày, không đổi tiền mặt.</li>
+<li><b>Lúc mời:</b> khi khách khen kết quả tại cơ sở, và khi CSKH gọi hỏi thăm ngày thứ 7.</li>
+<li><b>Trần chi phí:</b> giá vốn quà cho cả hai bên không quá 500.000đ mỗi khách mới. Cơ sở và kế toán tính giá vốn từng buổi trước khi chốt.</li>
+</ul>
+<div class="cmp"><p><b>Chi phí để có 35 khách mới</b></p>
+<div>Giới thiệu, tối đa<span style="width:49%">17,5 triệu</span></div>
+<div>Quảng cáo<span class="o" style="width:100%">35,7 triệu</span></div></div>
+</div></article>
+
+<article class="m" id="p2"><div><h3>2. Chăm sóc và gọi lại khách cũ</h3><p class="g">Tăng số lần quay lại, không tốn tiền tìm khách mới.</p></div>
+<ul><li>Chia khách theo dịch vụ đã làm và ngày đến gần nhất. Gọi trước nhóm đã quá hạn chăm sóc lại.</li>
+<li>Lịch liên hệ cố định: ngày 1 hỏi tình trạng da, ngày 7 hỏi kết quả và mời giới thiệu, ngày 30 nhắc lịch, ngày 90 mời quay lại.</li>
+<li>Gửi qua Zalo và điện thoại cho khách đã đồng ý nhận tin. Mỗi tin có một lời khuyên chăm da, không chỉ có khuyến mãi.</li></ul></article>
+
+<article class="m" id="p3"><div><h3>3. Đánh giá thật trên Google Maps</h3><p class="g">Khách gần cơ sở tìm thấy và yên tâm hơn trước khi đến.</p></div>
+<ul><li>Hoàn thiện hồ sơ từng cơ sở: ảnh thật, giờ mở cửa, dịch vụ, số điện thoại, giấy phép.</li>
+<li>Đặt mã QR tại quầy, mời mọi khách đánh giá sau buổi làm.</li>
+<li>Không tặng quà để đổi lấy đánh giá 5 sao. Trả lời mọi đánh giá trong 24 giờ, kể cả đánh giá xấu.</li></ul></article>
+
+<article class="m" id="p4"><div><h3>4. Kênh TikTok</h3><p class="g">Có lượt xem miễn phí. Video tốt dùng lại làm quảng cáo.</p></div>
+<ul><li>Bắt đầu từ chủ đề đã được quảng cáo kiểm chứng. Tháng 11, "live Phương cả mặt Hà Nội" tốn 724.000đ mỗi lượt mua, "Phân tích hay ha" 902.000đ, so với trung bình 1.020.000đ.</li>
+<li>Bốn tuyến nội dung: bác sĩ giải đáp, một ngày ở cơ sở, hành trình của khách thật, bóc tách lầm tưởng làm đẹp.</li>
+<li>Đăng 4-5 video mỗi tuần, quay gộp một buổi mỗi tuần. Chọn một gương mặt đại diện gắn bó lâu dài.</li>
+<li>Video tốt đăng lại lên Reels và YouTube Shorts, rồi đưa vào quảng cáo.</li></ul></article>
+
+<article class="m" id="p5"><div><h3>5. Cộng đồng Facebook</h3><p class="g">Nơi khách hỏi đáp và chia sẻ, Kangrea sở hữu lâu dài.</p></div>
+<ul><li>Lập một nhóm và làm kỹ. Tên gợi ý: "Trải nghiệm thẩm mỹ tại Hà Nội".</li>
+<li><b>Công khai Kangrea là bên quản trị.</b> Nhân viên đăng bài ghi rõ mình thuộc Kangrea.</li>
+<li><b>Chỉ đăng trải nghiệm thật</b>, có sự đồng ý của khách. Không dùng tài khoản ảo đóng vai khách hàng.</li>
+<li>Nội dung hằng tuần: hỏi đáp với bác sĩ, nhật ký phục hồi, cách nhận biết cơ sở không phép, bảng giá tham khảo.</li>
+<li>Mời 100 thành viên đầu từ khách cũ hài lòng. Cho phép cả ý kiến chưa hài lòng và trả lời công khai.</li>
+<li>Ở các nhóm bên ngoài như "tâm sự dao kéo": trả lời chuyên môn bằng tài khoản chính danh, theo nội quy từng nhóm.</li></ul></article>
+
+<article class="m" id="p6"><div><h3>6. Website SEO và GEO</h3><p class="g">Đón người đang chủ động tìm dịch vụ trên Google và công cụ AI.</p></div>
+<ul><li>GEO là giúp thương hiệu được các công cụ AI nhắc đến. Theo <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">hướng dẫn của Google</a>, nền tảng vẫn là SEO và nội dung có trải nghiệm thật, nên làm chung một kế hoạch.</li>
+<li>Mỗi dịch vụ một trang đầy đủ: ai phù hợp, quy trình, giá, rủi ro, thời gian hồi phục, bác sĩ phụ trách.</li>
+<li>Mỗi tháng 8 bài trả lời câu khách hay hỏi trong tin nhắn, có bác sĩ duyệt và ghi tên.</li>
+<li>Trang riêng cho từng cơ sở, thông tin khớp với Google Maps.</li>
+<li>Mỗi tháng thử 10 câu hỏi như "trẻ hóa da ở đâu Hà Nội" trên Google, ChatGPT và Gemini, ghi lại có nhắc Kangrea không.</li></ul></article>
+
+<article class="m" id="p7"><div><h3>7. Đối tác địa phương</h3><p class="g">Tiếp cận đúng nhóm khách của bên khác.</p></div>
+<ul><li>Chọn bên cùng nhóm khách, không cạnh tranh: studio ảnh cưới, salon tóc, phòng tập, cửa hàng thời trang, công ty quanh cơ sở.</li>
+<li>Trao đổi ưu đãi hai chiều, mỗi đối tác một mã riêng để đếm khách.</li>
+<li>Mỗi tháng một buổi soi da miễn phí tại văn phòng hoặc cơ sở đối tác.</li></ul></article>
+
+<article class="m"><div><h3>Nền tảng thương hiệu dùng chung</h3></div>
+<ul><li>Một câu định vị thống nhất.</li><li>Hồ sơ công khai về bác sĩ, giấy phép và thiết bị.</li><li>Quy trình xử lý khiếu nại trong 24 giờ.</li></ul></article>
+</section>
+
+<div class="tint"><section class="in" id="lo-trinh">
+<h2>Lộ trình 90 ngày và phân công</h2>
+<p class="sub">Chương trình giới thiệu mở sớm hơn các việc khác, từ tuần đầu tháng 1, ngay khi thể lệ và giá vốn được duyệt.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Phòng ban</th><th>Chuẩn bị<br>15/12 - 14/1</th><th>Chạy trước Tết<br>15/1 - 13/2</th><th>Đánh giá, mở rộng<br>14/2 - 15/3</th></tr></thead><tbody>
+<tr><td>Lễ tân, cơ sở</td><td data-l="15/12 - 14/1">Hỏi và ghi nguồn mọi khách mới; đặt QR đánh giá</td><td data-l="15/1 - 13/2">Mời giới thiệu tại quầy; phát mã</td><td data-l="14/2 - 15/3">Đối chiếu khách theo nguồn</td></tr>
+<tr><td>CSKH</td><td data-l="15/12 - 14/1">Lọc và chia nhóm khách cũ; viết kịch bản gọi</td><td data-l="15/1 - 13/2">Gọi lại khách cũ; chăm sóc ngày 1, 7, 30</td><td data-l="14/2 - 15/3">Gọi nhóm khách làm trước Tết</td></tr>
+<tr><td>Marketing</td><td data-l="15/12 - 14/1">Làm tài liệu giới thiệu; lập kênh TikTok và nhóm</td><td data-l="15/1 - 13/2">Đăng 4-5 video mỗi tuần; mời 100 thành viên đầu</td><td data-l="14/2 - 15/3">Đăng bài SEO; chọn tuyến video tốt</td></tr>
+<tr><td>Bác sĩ</td><td data-l="15/12 - 14/1">Chốt chủ đề và lịch quay</td><td data-l="15/1 - 13/2">Quay 1 buổi mỗi tuần; trả lời hỏi đáp</td><td data-l="14/2 - 15/3">Duyệt bài viết chuyên môn</td></tr>
+<tr><td>Sale, quản lý cơ sở</td><td data-l="15/12 - 14/1">Lập danh sách 20 đối tác</td><td data-l="15/1 - 13/2">Ký 3-5 đối tác đầu</td><td data-l="14/2 - 15/3">Giữ đối tác có khách</td></tr>
+<tr><td>Kế toán, pháp lý</td><td data-l="15/12 - 14/1">Tính giá vốn quà; duyệt thể lệ và mẫu đồng ý dùng hình ảnh</td><td data-l="15/1 - 13/2">Theo dõi quà đã trả</td><td data-l="14/2 - 15/3">Đối soát doanh thu theo nguồn</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:38px">Ngân sách thử: 30 triệu đồng mỗi tháng</h3>
+<p>TikTok 15 triệu, website 8 triệu, cộng đồng cùng Zalo và Google Maps 5 triệu, dự phòng 2 triệu. Đây là mức đề xuất, cần báo giá thật trước khi chi.</p>
+</section></div>
+
+<section class="in" id="cach-do">
+<h2>Mục tiêu: 60 khách mới mỗi tháng vào tháng thứ ba</h2>
+<p class="sub">Bằng khoảng 10% số lượt mua từ quảng cáo hiện nay. Khách cũ quay lại đếm riêng. SEO chưa tính chỉ tiêu khách trong 90 ngày đầu.</p>
+<div class="two">
+<table class="stack"><thead><tr><th>Nguồn</th><th>Khách/tháng</th><th>Theo dõi hằng tuần</th></tr></thead><tbody>
+<tr><td>Khách giới thiệu</td><td class="num" data-l="Khách mới mỗi tháng">35</td><td data-l="Theo dõi">Số mã phát ra, số khách dùng mã, giá vốn quà mỗi khách</td></tr>
+<tr><td>Google Maps</td><td class="num" data-l="Khách mới mỗi tháng">10</td><td data-l="Theo dõi">Số đánh giá mới, lượt gọi và chỉ đường</td></tr>
+<tr><td>TikTok</td><td class="num" data-l="Khách mới mỗi tháng">10</td><td data-l="Theo dõi">Lượt xem trung bình, số tin nhắn hỏi dịch vụ</td></tr>
+<tr><td>Đối tác và cộng đồng</td><td class="num" data-l="Khách mới mỗi tháng">5</td><td data-l="Theo dõi">Số khách theo mã đối tác, số bài do thành viên đăng</td></tr></tbody></table>
+<dl class="gate">
+<dt>14/1: đủ dữ liệu chưa?</dt><dd>Ít nhất 90% khách mới được ghi nguồn. Chưa đạt thì sửa khâu lễ tân trước khi mở rộng. Các chỉ tiêu được chỉnh theo số thật.</dd>
+<dt>13/2: khách có giới thiệu không?</dt><dd>Chương trình giới thiệu đạt 15 khách. Dưới mức này thì đổi quà hoặc cách mời.</dd>
+<dt>15/3: giữ nguồn nào?</dt><dd>Giữ và tăng tiền cho nguồn có chi phí mỗi khách dưới 1.020.000đ. Nguồn cao hơn thì thu hẹp, trừ SEO cần xét sau 6 tháng.</dd></dl>
+</div>
+</section>
+
+<div class="tint"><section class="in" id="phap-ly">
+<h2>Rủi ro lớn nhất là seeding đóng giả khách hàng</h2>
+<p class="sub">Có thể bị phạt, và bị phát hiện thì mất uy tín.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Việc cần tránh</th><th>Căn cứ tìm được</th><th>Cách làm an toàn</th></tr></thead><tbody>
+<tr><td>Viết hoặc mua đánh giá giả</td><td data-l="Căn cứ">Phạt đến 30 triệu đồng, Nghị định 24/2025 (<a href="https://vov.vn/xa-hoi/chong-review-ao-de-gianh-lai-long-tin-cua-nguoi-tieu-dung-so-the-nao-post1238001.vov">VOV</a>)</td><td data-l="An toàn">Chỉ đăng trải nghiệm thật</td></tr>
+<tr><td>Giấu việc tài trợ cho người có ảnh hưởng</td><td data-l="Căn cứ">Luật Bảo vệ quyền lợi người tiêu dùng 2023 cấm (<a href="https://moit.gov.vn/tin-tuc/bao-chi-voi-nguoi-dan/mot-so-quy-dinh-moi-tai-luat-bao-ve-quyen-loi-nguoi-tieu-dung-nam-2023.html">Bộ Công Thương</a>)</td><td data-l="An toàn">Ghi rõ bài được tài trợ</td></tr>
+<tr><td>Dùng hình ảnh, lời nói của khách khi chưa được đồng ý</td><td data-l="Căn cứ">Phạt 20-40 triệu đồng, Nghị định 87/2026 (<a href="https://doanhnghiephoinhap.vn/tu-1552026-siet-manh-vi-pham-quang-cao-muc-phat-cao-nhat-toi-100-trieu-dong-132411.html">Doanh nghiệp Hội nhập</a>)</td><td data-l="An toàn">Ký mẫu đồng ý trước khi quay</td></tr>
+<tr><td>Nói quá về công dụng dịch vụ</td><td data-l="Căn cứ">Phạt 80-100 triệu đồng, cùng nghị định</td><td data-l="An toàn">Bác sĩ duyệt nội dung, không cam kết kết quả</td></tr>
+<tr><td>Quảng cáo khám chữa bệnh thiếu thông tin bắt buộc</td><td data-l="Căn cứ"><a href="https://hethongphapluat.com/nghi-dinh-342-2025-nd-cp-huong-dan-luat-quang-cao/dieu-9">Điều 9 Nghị định 342/2025</a></td><td data-l="An toàn">Ghi tên, địa chỉ, số giấy phép, thời gian hoạt động, phạm vi chuyên môn</td></tr>
+</tbody></table></div>
+<p class="note">Mức phạt lấy từ bài báo, chưa đối chiếu văn bản gốc. Bộ phận pháp lý cần xác nhận thêm: thể lệ tặng quà giới thiệu cho dịch vụ khám chữa bệnh, và việc dùng ảnh trước sau hoặc lời cảm ơn của khách.</p>
+</section></div>
+</main>
+
+<div class="end"><section class="in">
+<h2>Việc làm được ngay, không cần chờ ngân sách</h2>
+<p>Từ 15/12, lễ tân hỏi và ghi "biết Kangrea từ đâu" với mọi khách mới.</p>
+</section></div>
+<footer class="in"><p>Số liệu: Google Sheet Kangrea, tab BC Tiền Ads (tháng 5-11/2026) và Báo cáo Tổng Thể (1-30/11/2026).</p></footer>
+
+<script>{
+const $=id=>document.getElementById(id);
+$('dots').innerHTML=Array.from({length:100},(_,i)=>`<i${i<57?' class="ad"':''}></i>`).join('');
+const d=[['T5',524.2,599.7],['T6',550.4,980],['T7',548.6,789.9],['T8',555.8,1086.5],['T9',540.7,1164.8],['T10',620.1,1115],['T11',610.3,1152.6]];
+const f=v=>Math.round(v).toLocaleString('vi-VN');
+$('cols').innerHTML=d.map(([m,a,r])=>`<div class="col" style="height:100%;display:flex;flex-direction:column;justify-content:flex-end" title="${m}: quảng cáo ${f(a)} triệu, doanh thu ${f(r)} triệu">${f(r)}<div class="bar" style="height:${r/1164.8*80}%"><span style="height:${a/r*100}%">${Math.round(a/r*100)}%</span></div>${m}</div>`).join('');
+const g=[['Khách giới thiệu khách',.5,1,'CSKH, cơ sở'],['Gọi lại khách cũ',.5,1,'CSKH, sale'],['Đánh giá Google Maps',1,2,'Lễ tân, marketing'],['Kênh TikTok',2,4,'Marketing, bác sĩ'],['Cộng đồng Facebook',3,6,'Marketing, CSKH'],['Website SEO và GEO',4,6,'Marketing, bác sĩ duyệt'],['Đối tác địa phương',1,3,'Sale, quản lý cơ sở']];
+const t=(a,b)=>b==1?'2-4 tuần':a==4?'Từ 4-6 tháng':`${a}-${b} tháng`;
+$('gantt').insertAdjacentHTML('beforeend',g.map(([n,a,b,w],i)=>`<div class="nm"><a href="#p${i+1}">${i+1}. ${n}</a></div><div class="tr"><i style="margin-left:${a/6*100}%;width:${(b-a)/6*100}%">${b-a>1?t(a,b):''}</i>${b-a>1?'':`<span>${t(a,b)}</span>`}</div><div class="who">${w}</div>`).join(''));
+}</script>
+</body>
+</html>
